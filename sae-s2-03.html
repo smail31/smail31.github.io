@@ -1,138 +1,52 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SAÉ S2.03 — Portfolio Smail Ouakli</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@400;500&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SAÉ 2.03 — Installation de services réseau · Smail Ouakli</title>
+<meta name="description" content="Administration d&#x27;un serveur Linux : site web Apache, MariaDB, phpMyAdmin, puis automatisation de la configuration avec Ansible.">
+<meta property="og:title" content="SAÉ 2.03 — Installation de services réseau · Smail Ouakli">
+<meta property="og:description" content="Administration d&#x27;un serveur Linux : site web Apache, MariaDB, phpMyAdmin, puis automatisation de la configuration avec Ansible.">
+<meta name="theme-color" content="#0b1324">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%234f7cff'/%3E%3Ctext x='32' y='42' font-size='28' font-family='Arial' font-weight='700' fill='white' text-anchor='middle'%3ESO%3C/text%3E%3C/svg%3E">
 </head>
 <body>
-  <nav class="navbar">
-    <a href="index.html" class="nav-logo">SO</a>
-    <div class="nav-links">
-      <a href="index.html">Accueil</a>
-      <a href="but1.html" class="active">BUT 1</a>
-    </div>
-  </nav>
-  <main>
-    <div class="sae-detail">
-      <div class="sae-detail__header">
-        <div class="sae-detail__meta">
-          <span class="sae-detail__id">SAÉ S2.03</span>
-          <span class="sae-card__status sae-card__status--done">Terminé</span>
-        </div>
-        <h1 class="sae-detail__title">Installation de<br>services réseau</h1>
-        <p class="sae-detail__subtitle">Déploiement Linux, site web, MariaDB, phpMyAdmin, Ansible</p>
-        <div class="sae-detail__skills-row">
-          <span>Linux Fedora</span><span>Apache</span><span>MariaDB</span><span>Ansible</span><span>SSH</span><span>Compétence 3 — Administrer</span>
-        </div>
-      </div>
+<nav class="nav" aria-label="Navigation principale"><div class="wrap">
+<a class="brand" href="index.html"><span class="logo">SO</span>Smail Ouakli</a>
+<button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false">&#9776;</button>
+<ul>
+<li><a href="index.html#apropos">À propos</a></li>
+<li><a href="index.html#competences">Compétences</a></li>
+<li><a href="index.html#projets">Projets</a></li>
+<li><a href="index.html#parcours">Parcours</a></li>
+<li><a href="index.html#contact">Contact</a></li>
+</ul></div></nav>
 
-      <div class="sae-detail__grid">
-
-        <div class="detail-block">
-          <div class="detail-block__label">📋 Bilan technique</div>
-          <h3>Contexte & Objectifs</h3>
-          <ul>
-            <li>Administrer un serveur Linux (Fedora) : comptes, services, pare-feu</li>
-            <li>Déployer site web Apache, BD MariaDB, phpMyAdmin, puis automatiser avec Ansible</li>
-          </ul>
-        </div>
-
-        <div class="detail-block">
-          <div class="detail-block__label">Ressources mobilisées</div>
-          <ul>
-            <li>R2.11 – Administration systèmes & réseaux</li>
-            <li>R2.04 – Gestion de données (MariaDB/SQL)</li>
-          </ul>
-        </div>
-
-        <div class="detail-block">
-          <div class="detail-block__label">Difficultés rencontrées</div>
-          <ul>
-            <li>Configuration du pare-feu pour exposer les services sans faille</li>
-            <li>Prise en main d'Ansible (playbooks, inventaire, modules)</li>
-            <li>Accès MariaDB distant via phpMyAdmin (config httpd + droits SQL)</li>
-          </ul>
-        </div>
-
-        <div class="detail-block">
-          <div class="detail-block__label">Objectifs atteints</div>
-          <ul>
-            <li>Serveur Linux opérationnel avec site, BD et phpMyAdmin</li>
-            <li>Playbook Ansible fonctionnel (groupe, utilisateur, fichier template)</li>
-          </ul>
-        </div>
-
-        <div class="detail-block">
-          <div class="detail-block__label">👥 Bilan humain — Équipe</div>
-          <ul>
-            <li>Travail en binôme (Smail Ouakli & Wail Moumtaz)</li>
-            <li>Bonne coordination avec comptes-rendus hebdomadaires</li>
-            <li>Progression en 4 semaines avec livrables à chaque séance</li>
-          </ul>
-        </div>
-
-        <div class="detail-block">
-          <div class="detail-block__label">Outils & Organisation</div>
-          <ul>
-            <li>Linux Fedora (serveur) + SSH</li>
-            <li>Apache httpd, MariaDB, PHP, phpMyAdmin</li>
-            <li>Ansible (venv Python) pour l'automatisation</li>
-          </ul>
-        </div>
-
-        <div class="detail-block detail-block--full">
-          <div class="detail-block__label">Mon rôle & mon autonomie</div>
-          <ul>
-            <li>Configuration du serveur Linux, création des comptes utilisateurs et gestion du pare-feu</li>
-            <li>Déploiement du site web et connexion MariaDB/phpMyAdmin</li>
-            <li>Rédaction du playbook Ansible final (Semaine 4) et du compte-rendu</li>
-          </ul>
-        </div>
-
-        <div class="detail-block">
-          <div class="detail-block__label">🎓 Auto-évaluation</div>
-          <div class="score-display">
-            <span class="score-display__num">4</span>
-            <span class="score-display__denom">/5</span>
-          </div>
-          <p class="score-display__label">Bonne maîtrise de l'administration Linux</p>
-          <p><strong>Compétence 3 — Administrer des systèmes informatiques communicants</strong><br>
-          AC1 : Configurer des services réseau (Apache, MariaDB, pare-feu)<br>
-          AC2 : Administrer un serveur Linux (comptes, droits, packages)<br>
-          AC3 : Automatiser les configurations avec Ansible</p>
-        </div>
-
-        <div class="detail-block">
-          <div class="detail-block__label">Retours & Progressions</div>
-          <div class="two-cols">
-            <div>
-              <div class="two-cols__heading two-cols__heading--keep">À conserver</div>
-              <ul>
-                <li>Méthode progressive semaine par semaine (comptes-rendus)</li>
-                <li>Usage d'Ansible pour automatiser</li>
-              </ul>
-            </div>
-            <div>
-              <div class="two-cols__heading two-cols__heading--improve">À perfectionner</div>
-              <ul>
-                <li>Sécuriser davantage (HTTPS, fail2ban)</li>
-                <li>Versionner les playbooks Ansible sur Git</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-
-      </div>
-      <p style="margin-top:2rem;"><a href="but1.html" style="font-family:var(--font-mono);font-size:0.8rem;color:var(--muted);">← Retour BUT 1</a></p>
-    </div>
-  </main>
-  <footer class="footer">
-    <p>Smail Ouakli · BUT Informatique · IUT Blagnac · 2024–2027</p>
-  </footer>
+<header class="page-hero"><div class="wrap">
+<div class="crumbs"><a href="index.html">Accueil</a> / <a href="index.html#projets">Projets</a> / SAÉ 2.03</div>
+<span class="code">SAÉ 2.03 · BUT 1 · Semestre 2</span>
+<h1>Installation de services réseau</h1>
+<p class="sub">Administration d&#x27;un serveur Linux : site web Apache, MariaDB, phpMyAdmin, puis automatisation de la configuration avec Ansible.</p>
+<div class="row"><span class="badge done">Terminé</span><span class="chip">Linux</span><span class="chip">Apache</span><span class="chip">MariaDB</span><span class="chip">phpMyAdmin</span><span class="chip">Ansible</span><span class="chip">SSH</span><span class="chip">Bash</span><span class="chip">HTML/CSS</span></div>
+</div></header>
+<main class="wrap detail">
+<div>
+<h2>Contexte</h2><p>Mettre en service, semaine après semaine, les services d'un serveur Linux pour un site de restaurant universitaire (site de démonstration pédagogique), avec un compte rendu à chaque étape.</p>
+<h2>Mission</h2><p>Créer les comptes, ouvrir les bons ports du pare-feu, déployer le site, la base de données et phpMyAdmin, puis automatiser le tout avec des playbooks Ansible.</p>
+<h2>Ce que j'ai réalisé</h2><ul><li>Configuration du serveur : comptes utilisateurs, droits, pare-feu.</li><li>Déploiement du site web et connexion de MariaDB à phpMyAdmin.</li><li>Écriture du playbook Ansible final (création de groupe, d'utilisateur, fichier généré depuis un modèle Jinja2) et vérification de l'idempotence.</li><li>Revue croisée des sites, bases de données et comptes invités d'autres groupes.</li></ul>
+<h2>En images</h2><div class="gallery"><figure><img src="assets/img/s203-accueil.webp" alt="Site déployé sur le serveur : page d&#x27;accueil" loading="lazy"><figcaption>Site déployé sur le serveur : page d&#x27;accueil</figcaption></figure><figure><img src="assets/img/s203-menu.webp" alt="Site déployé : menu de la semaine" loading="lazy"><figcaption>Site déployé : menu de la semaine</figcaption></figure></div><p class="note">Cliquez sur une image pour l'agrandir.</p>
+<h2>Bilan</h2><div class="two-col"><div class="panel"><h3>Ce que j'ai appris</h3><ul><li>Administrer un serveur Linux (comptes, services, pare-feu)</li><li>Automatiser une configuration avec Ansible</li></ul></div><div class="panel"><h3>Ce que je veux améliorer</h3><ul><li>Sécuriser davantage (HTTPS, fail2ban)</li><li>Versionner les playbooks</li></ul></div></div>
+<div class="pager"><a href="sae-s2-02.html"><small>← Précédente</small>SAÉ 2.02 — Exploration algorithmique d&#x27;un problème</a><a href="sae-s2-04.html" style="text-align:right"><small>Suivante →</small>SAÉ 2.04 — Exploitation d&#x27;une base de données</a></div>
+</div>
+<aside class="aside">
+<div class="panel"><h3>Compétences BUT</h3><div class="comp-mini"><a href="index.html#competences" style="--c:#0ea5e9"><b style="--c:#0ea5e9">C3</b>Administrer — Installer et gérer des systèmes et réseaux</a></div></div>
+<div class="panel"><h3>Équipe</h3><p style="margin:0">Binôme · 2026</p></div>
+<div class="panel"><h3>Technologies</h3><div class="chips"><span class="chip">Linux</span><span class="chip">Apache</span><span class="chip">MariaDB</span><span class="chip">phpMyAdmin</span><span class="chip">Ansible</span><span class="chip">SSH</span><span class="chip">Bash</span><span class="chip">HTML/CSS</span></div></div>
+<a class="btn btn-primary" href="index.html#projets" style="justify-content:center">← Toutes les SAÉ</a>
+</aside>
+</main>
+<footer><div class="wrap">Smail Ouakli · BUT Informatique · IUT de Blagnac · Portfolio mis à jour en décembre 2026</div></footer>
+<script src="assets/js/main.js"></script>
 </body>
 </html>

@@ -1,136 +1,52 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SAÉ S1.02 — Portfolio Smail Ouakli</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@400;500&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SAÉ 1.02 — Comparaison d&#x27;approches algorithmiques · Smail Ouakli</title>
+<meta name="description" content="Implémenter plusieurs algorithmes en Java, mesurer leurs performances et les comparer dans un tableau de synthèse.">
+<meta property="og:title" content="SAÉ 1.02 — Comparaison d&#x27;approches algorithmiques · Smail Ouakli">
+<meta property="og:description" content="Implémenter plusieurs algorithmes en Java, mesurer leurs performances et les comparer dans un tableau de synthèse.">
+<meta name="theme-color" content="#0b1324">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%234f7cff'/%3E%3Ctext x='32' y='42' font-size='28' font-family='Arial' font-weight='700' fill='white' text-anchor='middle'%3ESO%3C/text%3E%3C/svg%3E">
 </head>
 <body>
-  <nav class="navbar">
-    <a href="index.html" class="nav-logo">SO</a>
-    <div class="nav-links">
-      <a href="index.html">Accueil</a>
-      <a href="but1.html" class="active">BUT 1</a>
-    </div>
-  </nav>
-  <main>
-    <div class="sae-detail">
-      <div class="sae-detail__header">
-        <div class="sae-detail__meta">
-          <span class="sae-detail__id">SAÉ S1.02</span>
-          <span class="sae-card__status sae-card__status--done">Terminé</span>
-        </div>
-        <h1 class="sae-detail__title">Comparaison d'approches<br>algorithmiques</h1>
-        <p class="sae-detail__subtitle">Analyse de complexité — recherche séquentielle vs dichotomie</p>
-        <div class="sae-detail__skills-row">
-          <span>Algorithmique</span><span>Complexité Big-O</span><span>Java</span><span>Compétence 2 — Optimiser</span>
-        </div>
-      </div>
+<nav class="nav" aria-label="Navigation principale"><div class="wrap">
+<a class="brand" href="index.html"><span class="logo">SO</span>Smail Ouakli</a>
+<button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false">&#9776;</button>
+<ul>
+<li><a href="index.html#apropos">À propos</a></li>
+<li><a href="index.html#competences">Compétences</a></li>
+<li><a href="index.html#projets">Projets</a></li>
+<li><a href="index.html#parcours">Parcours</a></li>
+<li><a href="index.html#contact">Contact</a></li>
+</ul></div></nav>
 
-      <div class="sae-detail__grid">
+<header class="page-hero"><div class="wrap">
+<div class="crumbs"><a href="index.html">Accueil</a> / <a href="index.html#projets">Projets</a> / SAÉ 1.02</div>
+<span class="code">SAÉ 1.02 · BUT 1 · Semestre 1</span>
+<h1>Comparaison d&#x27;approches algorithmiques</h1>
+<p class="sub">Implémenter plusieurs algorithmes en Java, mesurer leurs performances et les comparer dans un tableau de synthèse.</p>
+<div class="row"><span class="badge done">Terminé</span><span class="chip">Java</span><span class="chip">Complexité</span><span class="chip">Tableur</span></div>
+</div></header>
+<main class="wrap detail">
+<div>
+<h2>Contexte</h2><p>Aborder la complexité des algorithmes de façon pratique, sur des données réelles (liste d'étudiants).</p>
+<h2>Mission</h2><p>Implémenter plusieurs approches, compter les opérations et rédiger un document de comparaison.</p>
+<h2>Ce que j'ai réalisé</h2><ul><li>Implémentation de la recherche par dichotomie.</li><li>Rédaction du bilan de comparaison et du tableau de synthèse.</li></ul>
 
-        <div class="detail-block">
-          <div class="detail-block__label">📋 Bilan technique</div>
-          <h3>Contexte & Objectifs</h3>
-          <ul>
-            <li>Aborder la complexité algorithmique d'un point de vue pratique</li>
-            <li>Implémenter plusieurs algorithmes et comparer leur complexité</li>
-          </ul>
-        </div>
-
-        <div class="detail-block">
-          <div class="detail-block__label">Ressources mobilisées</div>
-          <ul>
-            <li>R1.01 – Initiation au développement</li>
-            <li>R1.06 – Mathématiques discrètes (complexité)</li>
-          </ul>
-        </div>
-
-        <div class="detail-block">
-          <div class="detail-block__label">Difficultés rencontrées</div>
-          <ul>
-            <li>Adapter l'algorithme vu en cours à la situation réelle</li>
-            <li>Rédaction du document de synthèse comparatif</li>
-          </ul>
-        </div>
-
-        <div class="detail-block">
-          <div class="detail-block__label">Objectifs atteints</div>
-          <ul>
-            <li>Objectifs atteints dans les délais</li>
-            <li>Tableau de synthèse comparatif produit</li>
-          </ul>
-        </div>
-
-        <div class="detail-block">
-          <div class="detail-block__label">👥 Bilan humain — Équipe</div>
-          <ul>
-            <li>Ambiance de travail correcte tout au long de la SAÉ</li>
-            <li>Bonne implication de tous les membres</li>
-            <li>Communication correcte et régulière</li>
-          </ul>
-        </div>
-
-        <div class="detail-block">
-          <div class="detail-block__label">Outils & Organisation</div>
-          <ul>
-            <li>Partage de code & documents via Google Drive</li>
-            <li>Échanges via Discord</li>
-            <li>Répartition des tâches par membre (1 algo par personne)</li>
-          </ul>
-        </div>
-
-        <div class="detail-block detail-block--full">
-          <div class="detail-block__label">Mon rôle & mon autonomie</div>
-          <ul>
-            <li>Implémentation de l'algorithme de recherche par dichotomie</li>
-            <li>Participation à la rédaction du bilan de comparaison et du tableau de synthèse</li>
-            <li>Bonne autonomie sur la partie implémentation, décisions prises en binôme pour la synthèse</li>
-          </ul>
-        </div>
-
-        <div class="detail-block">
-          <div class="detail-block__label">🎓 Auto-évaluation</div>
-          <div class="score-display">
-            <span class="score-display__num">3</span>
-            <span class="score-display__denom">/5</span>
-          </div>
-          <p class="score-display__label">Bonne compréhension de la complexité pratique</p>
-          <p><strong>Compétence 2 — Appréhender et construire des algorithmes</strong><br>
-          AC1 : Analyser un problème avec méthode<br>
-          AC2 : Comparer des algorithmes pour des problèmes classiques</p>
-        </div>
-
-        <div class="detail-block">
-          <div class="detail-block__label">Retours & Progressions</div>
-          <div class="two-cols">
-            <div>
-              <div class="two-cols__heading two-cols__heading--keep">À conserver</div>
-              <ul>
-                <li>Rigueur dans la comparaison objective des algos</li>
-                <li>Travail de synthèse efficace</li>
-              </ul>
-            </div>
-            <div>
-              <div class="two-cols__heading two-cols__heading--improve">À perfectionner</div>
-              <ul>
-                <li>Utiliser Git pour le partage de code</li>
-                <li>Approfondir la notation Big-O théorique</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-
-      </div>
-      <p style="margin-top:2rem;"><a href="but1.html" style="font-family:var(--font-mono);font-size:0.8rem;color:var(--muted);">← Retour BUT 1</a></p>
-    </div>
-  </main>
-  <footer class="footer">
-    <p>Smail Ouakli · BUT Informatique · IUT Blagnac · 2024–2027</p>
-  </footer>
+<h2>Bilan</h2><div class="two-col"><div class="panel"><h3>Ce que j'ai appris</h3><ul><li>Comparer objectivement des algorithmes</li></ul></div><div class="panel"><h3>Ce que je veux améliorer</h3><ul><li>Approfondir la notation O()</li></ul></div></div>
+<div class="pager"><a href="sae-s1-01.html"><small>← Précédente</small>SAÉ 1.01 — Implémentation d&#x27;un besoin client</a><a href="sae-s1-03.html" style="text-align:right"><small>Suivante →</small>SAÉ 1.03 — Scripts Bash : projet Antivirus</a></div>
+</div>
+<aside class="aside">
+<div class="panel"><h3>Compétences BUT</h3><div class="comp-mini"><a href="index.html#competences" style="--c:#8b5cf6"><b style="--c:#8b5cf6">C2</b>Optimiser — Appréhender et construire des algorithmes</a></div></div>
+<div class="panel"><h3>Équipe</h3><p style="margin:0">Groupe · 2025</p></div>
+<div class="panel"><h3>Technologies</h3><div class="chips"><span class="chip">Java</span><span class="chip">Complexité</span><span class="chip">Tableur</span></div></div>
+<a class="btn btn-primary" href="index.html#projets" style="justify-content:center">← Toutes les SAÉ</a>
+</aside>
+</main>
+<footer><div class="wrap">Smail Ouakli · BUT Informatique · IUT de Blagnac · Portfolio mis à jour en décembre 2026</div></footer>
+<script src="assets/js/main.js"></script>
 </body>
 </html>

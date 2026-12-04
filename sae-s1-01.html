@@ -1,143 +1,55 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SAÉ S1.01 — Portfolio Smail Ouakli</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@400;500&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SAÉ 1.01 — Implémentation d&#x27;un besoin client · Smail Ouakli</title>
+<meta name="description" content="Programme Java de gestion d&#x27;un concours de saut d&#x27;obstacles : saisie des résultats, calcul des pénalités et des temps compensés, podium.">
+<meta property="og:title" content="SAÉ 1.01 — Implémentation d&#x27;un besoin client · Smail Ouakli">
+<meta property="og:description" content="Programme Java de gestion d&#x27;un concours de saut d&#x27;obstacles : saisie des résultats, calcul des pénalités et des temps compensés, podium.">
+<meta name="theme-color" content="#0b1324">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%234f7cff'/%3E%3Ctext x='32' y='42' font-size='28' font-family='Arial' font-weight='700' fill='white' text-anchor='middle'%3ESO%3C/text%3E%3C/svg%3E">
 </head>
 <body>
+<nav class="nav" aria-label="Navigation principale"><div class="wrap">
+<a class="brand" href="index.html"><span class="logo">SO</span>Smail Ouakli</a>
+<button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false">&#9776;</button>
+<ul>
+<li><a href="index.html#apropos">À propos</a></li>
+<li><a href="index.html#competences">Compétences</a></li>
+<li><a href="index.html#projets">Projets</a></li>
+<li><a href="index.html#parcours">Parcours</a></li>
+<li><a href="index.html#contact">Contact</a></li>
+</ul></div></nav>
 
-  <nav class="navbar">
-    <a href="index.html" class="nav-logo">SO</a>
-    <div class="nav-links">
-      <a href="index.html">Accueil</a>
-      <a href="but1.html" class="active">BUT 1</a>
-    </div>
-  </nav>
-
-  <main>
-    <div class="sae-detail">
-      <div class="sae-detail__header">
-        <div class="sae-detail__meta">
-          <span class="sae-detail__id">SAÉ S1.01</span>
-          <span class="sae-card__status sae-card__status--done">Terminé</span>
-        </div>
-        <h1 class="sae-detail__title">Implémentation<br>d'un besoin client</h1>
-        <p class="sae-detail__subtitle">Application de gestion d'un concours de saut d'obstacle</p>
-        <div class="sae-detail__skills-row">
-          <span>Java</span><span>Gestion de projet</span><span>Compétence 1 — Réaliser</span><span>Compétence 5 — Conduire un projet</span>
-        </div>
-      </div>
-
-      <div class="sae-detail__grid">
-
-        <div class="detail-block">
-          <div class="detail-block__label">📋 Bilan technique</div>
-          <h3>Contexte & Objectifs</h3>
-          <ul>
-            <li>Développer une première application répondant à un besoin client</li>
-            <li>Gérer un concours hippique : calcul de pénalités, podium, saisies</li>
-          </ul>
-        </div>
-
-        <div class="detail-block">
-          <div class="detail-block__label">Ressources mobilisées</div>
-          <ul>
-            <li>R1.01 – Initiation au développement (Java)</li>
-            <li>R1.05 – Gestion de projet & communication</li>
-          </ul>
-        </div>
-
-        <div class="detail-block">
-          <div class="detail-block__label">Difficultés rencontrées</div>
-          <ul>
-            <li>Communication entre membres du groupe</li>
-            <li>Intégration des fonctions de chaque sous-groupe</li>
-            <li>Différences de niveau entre membres</li>
-          </ul>
-        </div>
-
-        <div class="detail-block">
-          <div class="detail-block__label">Objectifs atteints</div>
-          <ul>
-            <li>Programme fonctionnel et livré dans les délais</li>
-            <li>Toutes les fonctionnalités demandées implémentées</li>
-          </ul>
-        </div>
-
-        <div class="detail-block">
-          <div class="detail-block__label">👥 Bilan humain</div>
-          <h3>Équipe</h3>
-          <ul>
-            <li>Bonne ambiance de travail générale</li>
-            <li>Manque d'investissement de certains membres</li>
-            <li>Manque de communication entre sous-groupes</li>
-          </ul>
-        </div>
-
-        <div class="detail-block">
-          <div class="detail-block__label">Outils & Organisation</div>
-          <ul>
-            <li>Partage de code & documents par e-mail</li>
-            <li>Échanges en temps réel via Discord</li>
-            <li>Répartition en sous-groupes par fonctionnalité</li>
-          </ul>
-        </div>
-
-        <div class="detail-block detail-block--full">
-          <div class="detail-block__label">Mon rôle & mon autonomie</div>
-          <ul>
-            <li>Développement des fonctions de calcul (pénalités, manche) et du programme principal (Main)</li>
-            <li>Intégration et mise en relation de toutes les fonctions développées par l'équipe</li>
-            <li>Prise de décision sur l'architecture du Main et la logique de calcul</li>
-          </ul>
-        </div>
-
-        <div class="detail-block">
-          <div class="detail-block__label">🎓 Auto-évaluation</div>
-          <div class="score-display">
-            <span class="score-display__num">3</span>
-            <span class="score-display__denom">/5</span>
-          </div>
-          <p class="score-display__label">Maîtrise partielle, 1ère application Java complète</p>
-          <p><strong>Compétence 1 — Réaliser des applications informatiques simples</strong><br>
-          AC1 : Implémenter des conceptions simples en Java<br>
-          AC3 : Faire des essais et évaluer les résultats en regard des spécifications</p>
-        </div>
-
-        <div class="detail-block">
-          <div class="detail-block__label">Retours & Progressions</div>
-          <div class="two-cols">
-            <div>
-              <div class="two-cols__heading two-cols__heading--keep">À conserver</div>
-              <ul>
-                <li>Bonne gestion de la logique métier (calculs)</li>
-                <li>Travail en sous-groupes efficace</li>
-              </ul>
-            </div>
-            <div>
-              <div class="two-cols__heading two-cols__heading--improve">À perfectionner</div>
-              <ul>
-                <li>Communication équipe à structurer (Git dès maintenant)</li>
-                <li>Tests plus systématiques</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-
-      </div>
-
-      <p style="margin-top:2rem;"><a href="but1.html" style="font-family:var(--font-mono);font-size:0.8rem;color:var(--muted);">← Retour BUT 1</a></p>
-    </div>
-  </main>
-
-  <footer class="footer">
-    <p>Smail Ouakli · BUT Informatique · IUT Blagnac · 2024–2027</p>
-  </footer>
-
+<header class="page-hero"><div class="wrap">
+<div class="crumbs"><a href="index.html">Accueil</a> / <a href="index.html#projets">Projets</a> / SAÉ 1.01</div>
+<span class="code">SAÉ 1.01 · BUT 1 · Semestre 1</span>
+<h1>Implémentation d&#x27;un besoin client</h1>
+<p class="sub">Programme Java de gestion d&#x27;un concours de saut d&#x27;obstacles : saisie des résultats, calcul des pénalités et des temps compensés, podium.</p>
+<div class="row"><span class="badge done">Terminé</span><span class="chip">Java</span><span class="chip">BlueJ</span></div>
+</div></header>
+<main class="wrap detail">
+<div>
+<h2>Contexte</h2><p>Première application complète : répondre au besoin d'un organisateur de concours hippique.</p>
+<h2>Mission</h2><p>Saisir les données de la course et les résultats de chaque manche, calculer les pénalités et afficher le classement.</p>
+<h2>Ce que j'ai réalisé</h2><ul><li>Toutes les fonctions de calcul : chutes, refus, pénalités de temps, manche.</li><li>Programme principal qui relie les fonctions écrites par les sous-groupes.</li><li>Programme livré dans les délais avec toutes les fonctionnalités demandées.</li></ul>
+<h2>Extrait</h2><div class="panel"><h3 style="font-size:14px;color:var(--muted)">Application.java — répartition dans l&#x27;équipe (extrait du compte rendu)</h3><pre style="margin:0;white-space:pre-wrap;font-family:var(--mono);font-size:14px">SMAIL : CALCULS : Main, Chute, Refus, Moins25, Penalite, Manche
+NATHAN : SAISIES : Main, CtrlE, MinE, NbB, TabTemps
+JULIEN : PODIUM : TopC, Doublon
+LUCA : AfficherTab, DOC, JEU D&#x27;ESSAIS, TRACE</pre></div>
+<h2>Bilan</h2><div class="two-col"><div class="panel"><h3>Ce que j'ai appris</h3><ul><li>Logique métier et calculs</li><li>Intégrer le code de plusieurs personnes</li></ul></div><div class="panel"><h3>Ce que je veux améliorer</h3><ul><li>Partager le code avec Git plutôt que par e-mail</li><li>Tester plus systématiquement</li></ul></div></div>
+<div class="pager"><a href="sae-s2-06.html"><small>← Précédente</small>SAÉ 2.06 — Organisation d&#x27;un travail d&#x27;équipe</a><a href="sae-s1-02.html" style="text-align:right"><small>Suivante →</small>SAÉ 1.02 — Comparaison d&#x27;approches algorithmiques</a></div>
+</div>
+<aside class="aside">
+<div class="panel"><h3>Compétences BUT</h3><div class="comp-mini"><a href="index.html#competences" style="--c:#4f7cff"><b style="--c:#4f7cff">C1</b>Réaliser — Développer des applications informatiques</a></div></div>
+<div class="panel"><h3>Équipe</h3><p style="margin:0">Groupe de 4 · 2025</p></div>
+<div class="panel"><h3>Technologies</h3><div class="chips"><span class="chip">Java</span><span class="chip">BlueJ</span></div></div>
+<a class="btn btn-primary" href="index.html#projets" style="justify-content:center">← Toutes les SAÉ</a>
+</aside>
+</main>
+<footer><div class="wrap">Smail Ouakli · BUT Informatique · IUT de Blagnac · Portfolio mis à jour en décembre 2026</div></footer>
+<script src="assets/js/main.js"></script>
 </body>
 </html>

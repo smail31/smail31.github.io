@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SAÉ 3.01 — Conception et développement d&#x27;une application · Smail Ouakli</title>
+<meta name="description" content="Site e-commerce Kopi-Kaat (PHP) et application JavaFX de visualisation d&#x27;algorithmes d&#x27;ordonnancement calculés en Python, menés en Scrum à 4.">
+<meta property="og:title" content="SAÉ 3.01 — Conception et développement d&#x27;une application · Smail Ouakli">
+<meta property="og:description" content="Site e-commerce Kopi-Kaat (PHP) et application JavaFX de visualisation d&#x27;algorithmes d&#x27;ordonnancement calculés en Python, menés en Scrum à 4.">
+<meta name="theme-color" content="#0b1324">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%234f7cff'/%3E%3Ctext x='32' y='42' font-size='28' font-family='Arial' font-weight='700' fill='white' text-anchor='middle'%3ESO%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<nav class="nav" aria-label="Navigation principale"><div class="wrap">
+<a class="brand" href="index.html"><span class="logo">SO</span>Smail Ouakli</a>
+<button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false">&#9776;</button>
+<ul>
+<li><a href="index.html#apropos">À propos</a></li>
+<li><a href="index.html#competences">Compétences</a></li>
+<li><a href="index.html#projets">Projets</a></li>
+<li><a href="index.html#parcours">Parcours</a></li>
+<li><a href="index.html#contact">Contact</a></li>
+</ul></div></nav>
+
+<header class="page-hero"><div class="wrap">
+<div class="crumbs"><a href="index.html">Accueil</a> / <a href="index.html#projets">Projets</a> / SAÉ 3.01</div>
+<span class="code">SAÉ 3.01 · BUT 2 · Semestre 3</span>
+<h1>Conception et développement d&#x27;une application</h1>
+<p class="sub">Site e-commerce Kopi-Kaat (PHP) et application JavaFX de visualisation d&#x27;algorithmes d&#x27;ordonnancement calculés en Python, menés en Scrum à 4.</p>
+<div class="row"><span class="badge">En cours</span><span class="chip">Java 21</span><span class="chip">JavaFX</span><span class="chip">Maven</span><span class="chip">Python</span><span class="chip">PHP</span><span class="chip">HTML/CSS</span><span class="chip">SQL</span><span class="chip">Git/GitHub</span><span class="chip">Scrum</span><span class="chip">UML</span></div>
+</div></header>
+<main class="wrap detail">
+<div>
+<h2>Contexte</h2><p>Projet de 2e année mené en équipe de quatre, en sprints Scrum avec réunions formalisées (ordre du jour, compte rendu, analyse de sprint). Il comporte deux volets :</p><ul><li><b>Volet web</b> : un site e-commerce pour <b>Kopi-Kaat</b>, une boutique de peluches, à partir de son cahier des charges (catalogue, panier, commande, compte client, back-office). L'équipe a aussi répondu à un appel d'offres.</li><li><b>Volet Java / Python</b> : visualiser et comparer plusieurs algorithmes d'ordonnancement de processus (FIFO, priorité, Round Robin). Un programme Python calcule l'ordonnancement et écrit des fichiers CSV ; une application JavaFX le paramètre, le lance et affiche les résultats.</li></ul>
+<h2>Mission</h2><p>Livrer une application JavaFX exécutable (.jar) avec sa Javadoc et sa documentation technique, puis la défendre à l'oral ; en parallèle, construire les premières pages du site Kopi-Kaat.</p>
+<h2>Ce que j'ai réalisé</h2><ul><li>Partie « affichages généraux » de l'application JavaFX : vue <b>Processus Infos</b> (liste des processus, dates de soumission, de début et de fin, RAM, processeurs utilisés) avec choix de l'algorithme dans une liste déroulante.</li><li>Vue <b>Métriques</b> : tableau (TableView) et graphique en barres (BarChart) comparant temps d'attente moyen, temps de réponse moyen et makespan pour chaque algorithme.</li><li>Modèle Java <code>Metriques</code>, lecture du fichier <code>metriques.csv</code> et export de ce fichier côté Python, pour relier les deux programmes.</li><li>Site Kopi-Kaat : en-tête, pied de page et gabarit commun (PHP inclus dans chaque page), et traitement de la connexion (mots de passe hachés, base de données à brancher).</li><li>Animation de la réunion de sprint review de la semaine 48.</li></ul>
+<h2>En images</h2><div class="gallery"><figure><img src="assets/img/s301-metriques.webp" alt="Application JavaFX : comparaison des algorithmes (tableau + graphique) — ma partie" loading="lazy"><figcaption>Application JavaFX : comparaison des algorithmes (tableau + graphique) — ma partie</figcaption></figure><figure><img src="assets/img/s301-processus.webp" alt="Application JavaFX : détail d&#x27;un processus pour l&#x27;algorithme choisi — ma partie" loading="lazy"><figcaption>Application JavaFX : détail d&#x27;un processus pour l&#x27;algorithme choisi — ma partie</figcaption></figure><figure><img src="assets/img/s301-kopikaat.webp" alt="Site Kopi-Kaat : catalogue (version de travail, images provisoires)" loading="lazy"><figcaption>Site Kopi-Kaat : catalogue (version de travail, images provisoires)</figcaption></figure><figure><img src="assets/img/s301-sep.webp" alt="Schéma d&#x27;enchaînement des pages du site Kopi-Kaat" loading="lazy"><figcaption>Schéma d&#x27;enchaînement des pages du site Kopi-Kaat</figcaption></figure></div><p class="note">Cliquez sur une image pour l'agrandir.</p>
+<h2>Bilan</h2><div class="two-col"><div class="panel"><h3>Ce que j'ai appris</h3><ul><li>Architecture MVC JavaFX (FXML + contrôleurs) et composants standards (TableView, BarChart, ComboBox)</li><li>Faire communiquer deux programmes par fichiers (Java ↔ Python)</li><li>Travail en sprints, réunions formalisées, suivi Git en équipe</li></ul></div><div class="panel"><h3>Ce que je veux améliorer</h3><ul><li>Travailler par branches et pull requests relues, comme demandé par les enseignants</li><li>Finaliser la base de données du site et les tests du .jar</li></ul></div></div>
+<div class="pager"><span></span><a href="sae-s2-01.html" style="text-align:right"><small>Suivante →</small>SAÉ 2.01 &amp; 2.05 — Développement d&#x27;une application &amp; gestion de projet</a></div>
+</div>
+<aside class="aside">
+<div class="panel"><h3>Compétences BUT</h3><div class="comp-mini"><a href="index.html#competences" style="--c:#4f7cff"><b style="--c:#4f7cff">C1</b>Réaliser — Développer des applications informatiques</a><a href="index.html#competences" style="--c:#0ea5e9"><b style="--c:#0ea5e9">C3</b>Administrer — Installer et gérer des systèmes et réseaux</a><a href="index.html#competences" style="--c:#f59e0b"><b style="--c:#f59e0b">C5</b>Conduire — Conduire un projet informatique</a><a href="index.html#competences" style="--c:#ef4444"><b style="--c:#ef4444">C6</b>Collaborer — Travailler dans une équipe informatique</a></div></div>
+<div class="panel"><h3>Équipe</h3><p style="margin:0">Équipe 2B-12 de 4 étudiants · 2026-2027</p></div>
+<div class="panel"><h3>Technologies</h3><div class="chips"><span class="chip">Java 21</span><span class="chip">JavaFX</span><span class="chip">Maven</span><span class="chip">Python</span><span class="chip">PHP</span><span class="chip">HTML/CSS</span><span class="chip">SQL</span><span class="chip">Git/GitHub</span><span class="chip">Scrum</span><span class="chip">UML</span></div></div>
+<a class="btn btn-primary" href="index.html#projets" style="justify-content:center">← Toutes les SAÉ</a>
+</aside>
+</main>
+<footer><div class="wrap">Smail Ouakli · BUT Informatique · IUT de Blagnac · Portfolio mis à jour en décembre 2026</div></footer>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

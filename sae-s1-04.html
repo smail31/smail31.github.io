@@ -1,138 +1,52 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SAÉ S1.04 — Portfolio Smail Ouakli</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@400;500&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SAÉ 1.04 — Création d&#x27;une base de données · Smail Ouakli</title>
+<meta name="description" content="Modéliser une base relationnelle à partir d&#x27;un vrai bon de commande : dictionnaire de données, MCD, MLD et script SQL.">
+<meta property="og:title" content="SAÉ 1.04 — Création d&#x27;une base de données · Smail Ouakli">
+<meta property="og:description" content="Modéliser une base relationnelle à partir d&#x27;un vrai bon de commande : dictionnaire de données, MCD, MLD et script SQL.">
+<meta name="theme-color" content="#0b1324">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%234f7cff'/%3E%3Ctext x='32' y='42' font-size='28' font-family='Arial' font-weight='700' fill='white' text-anchor='middle'%3ESO%3C/text%3E%3C/svg%3E">
 </head>
 <body>
-  <nav class="navbar">
-    <a href="index.html" class="nav-logo">SO</a>
-    <div class="nav-links">
-      <a href="index.html">Accueil</a>
-      <a href="but1.html" class="active">BUT 1</a>
-    </div>
-  </nav>
-  <main>
-    <div class="sae-detail">
-      <div class="sae-detail__header">
-        <div class="sae-detail__meta">
-          <span class="sae-detail__id">SAÉ S1.04</span>
-          <span class="sae-card__status sae-card__status--done">Terminé</span>
-        </div>
-        <h1 class="sae-detail__title">Création d'une<br>base de données</h1>
-        <p class="sae-detail__subtitle">Modélisation & implémentation BD — Bon de commande 3 Suisses</p>
-        <div class="sae-detail__skills-row">
-          <span>SQL</span><span>MariaDB</span><span>WinDesign</span><span>MCD/MLD</span><span>Compétence 4 — Gérer des données</span>
-        </div>
-      </div>
+<nav class="nav" aria-label="Navigation principale"><div class="wrap">
+<a class="brand" href="index.html"><span class="logo">SO</span>Smail Ouakli</a>
+<button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false">&#9776;</button>
+<ul>
+<li><a href="index.html#apropos">À propos</a></li>
+<li><a href="index.html#competences">Compétences</a></li>
+<li><a href="index.html#projets">Projets</a></li>
+<li><a href="index.html#parcours">Parcours</a></li>
+<li><a href="index.html#contact">Contact</a></li>
+</ul></div></nav>
 
-      <div class="sae-detail__grid">
-
-        <div class="detail-block">
-          <div class="detail-block__label">📋 Bilan technique</div>
-          <h3>Contexte & Objectifs</h3>
-          <ul>
-            <li>Analyser un bon de commande réel (3 Suisses) et modéliser la BD</li>
-            <li>Produire un dictionnaire de données, MCD, MLD et scripts SQL</li>
-          </ul>
-        </div>
-
-        <div class="detail-block">
-          <div class="detail-block__label">Ressources mobilisées</div>
-          <ul>
-            <li>R1.04 – Introduction aux bases de données</li>
-            <li>R1.01 – Initiation au développement (SQL)</li>
-          </ul>
-        </div>
-
-        <div class="detail-block">
-          <div class="detail-block__label">Difficultés rencontrées</div>
-          <ul>
-            <li>Identifier toutes les dépendances fonctionnelles du bon de commande</li>
-            <li>Normalisation (3NF) et gestion des formes de livraison / paiement</li>
-            <li>Itérations sur 3 livrables avec corrections enseignant</li>
-          </ul>
-        </div>
-
-        <div class="detail-block">
-          <div class="detail-block__label">Objectifs atteints</div>
-          <ul>
-            <li>3 livrables rendus (dictionnaire, MCD/MLD, SQL LDD)</li>
-            <li>Script SQL fonctionnel créant la base complète</li>
-          </ul>
-        </div>
-
-        <div class="detail-block">
-          <div class="detail-block__label">👥 Bilan humain — Équipe</div>
-          <ul>
-            <li>Travail en binôme (Smail Ouakli & Wail Moumtaz)</li>
-            <li>Répartition équilibrée des tâches entre les 3 livrables</li>
-            <li>Bonne communication, itérations prises en compte rapidement</li>
-          </ul>
-        </div>
-
-        <div class="detail-block">
-          <div class="detail-block__label">Outils & Organisation</div>
-          <ul>
-            <li>WinDesign pour la modélisation MCD/MLD</li>
-            <li>MariaDB/SQL pour l'implémentation</li>
-            <li>Google Drive pour le partage de documents</li>
-          </ul>
-        </div>
-
-        <div class="detail-block detail-block--full">
-          <div class="detail-block__label">Mon rôle & mon autonomie</div>
-          <ul>
-            <li>Co-responsable de la modélisation (dictionnaire de données, MCD, MLD)</li>
-            <li>Participation active à la rédaction des 3 livrables</li>
-            <li>Forte implication sur la correction entre livrables, autonomie sur la partie SQL</li>
-          </ul>
-        </div>
-
-        <div class="detail-block">
-          <div class="detail-block__label">🎓 Auto-évaluation</div>
-          <div class="score-display">
-            <span class="score-display__num">4</span>
-            <span class="score-display__denom">/5</span>
-          </div>
-          <p class="score-display__label">Bonne maîtrise de la modélisation BD</p>
-          <p><strong>Compétence 4 — Gérer des données de l'information</strong><br>
-          AC1 : Mettre à jour et interroger une BD relationnelle<br>
-          AC2 : Visualiser des données (MCD/MLD)<br>
-          AC3 : Concevoir une BD relationnelle normalisée</p>
-        </div>
-
-        <div class="detail-block">
-          <div class="detail-block__label">Retours & Progressions</div>
-          <div class="two-cols">
-            <div>
-              <div class="two-cols__heading two-cols__heading--keep">À conserver</div>
-              <ul>
-                <li>Méthode de modélisation rigoureuse (dictionnaire → MCD → SQL)</li>
-                <li>Itérations avec corrections prises en compte</li>
-              </ul>
-            </div>
-            <div>
-              <div class="two-cols__heading two-cols__heading--improve">À perfectionner</div>
-              <ul>
-                <li>Aller plus loin sur les requêtes SQL complexes (jointures, agrégats)</li>
-                <li>Versionner les scripts SQL avec Git</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-
-      </div>
-      <p style="margin-top:2rem;"><a href="but1.html" style="font-family:var(--font-mono);font-size:0.8rem;color:var(--muted);">← Retour BUT 1</a></p>
-    </div>
-  </main>
-  <footer class="footer">
-    <p>Smail Ouakli · BUT Informatique · IUT Blagnac · 2024–2027</p>
-  </footer>
+<header class="page-hero"><div class="wrap">
+<div class="crumbs"><a href="index.html">Accueil</a> / <a href="index.html#projets">Projets</a> / SAÉ 1.04</div>
+<span class="code">SAÉ 1.04 · BUT 1 · Semestre 1</span>
+<h1>Création d&#x27;une base de données</h1>
+<p class="sub">Modéliser une base relationnelle à partir d&#x27;un vrai bon de commande : dictionnaire de données, MCD, MLD et script SQL.</p>
+<div class="row"><span class="badge done">Terminé</span><span class="chip">SQL</span><span class="chip">MariaDB</span><span class="chip">WinDesign</span><span class="chip">MCD/MLD</span></div>
+</div></header>
+<main class="wrap detail">
+<div>
+<h2>Contexte</h2><p>Analyser un bon de commande d'un site de vente par correspondance et en déduire la base de données.</p>
+<h2>Mission</h2><p>Trois livrables corrigés au fil de l'eau : dictionnaire de données, modèles conceptuel et logique, script de création SQL.</p>
+<h2>Ce que j'ai réalisé</h2><ul><li>Dictionnaire de données, MCD et MLD (co-responsable).</li><li>Script SQL qui crée la base complète.</li><li>Prise en compte des corrections entre les livrables.</li></ul>
+<h2>En images</h2><div class="gallery one"><figure><img src="assets/img/s104-dictionnaire.webp" alt="Extrait du dictionnaire de données" loading="lazy"><figcaption>Extrait du dictionnaire de données</figcaption></figure></div><p class="note">Cliquez sur une image pour l'agrandir.</p>
+<h2>Bilan</h2><div class="two-col"><div class="panel"><h3>Ce que j'ai appris</h3><ul><li>Méthode : dictionnaire → MCD → MLD → SQL</li><li>Normalisation</li></ul></div><div class="panel"><h3>Ce que je veux améliorer</h3><ul><li>Requêtes plus complexes (jointures, agrégats)</li></ul></div></div>
+<div class="pager"><a href="sae-s1-03.html"><small>← Précédente</small>SAÉ 1.03 — Scripts Bash : projet Antivirus</a><a href="sae-s1-05.html" style="text-align:right"><small>Suivante →</small>SAÉ 1.05 — Recueil de besoins</a></div>
+</div>
+<aside class="aside">
+<div class="panel"><h3>Compétences BUT</h3><div class="comp-mini"><a href="index.html#competences" style="--c:#22c3a6"><b style="--c:#22c3a6">C4</b>Gérer — Concevoir et exploiter des données</a></div></div>
+<div class="panel"><h3>Équipe</h3><p style="margin:0">Binôme · 2025</p></div>
+<div class="panel"><h3>Technologies</h3><div class="chips"><span class="chip">SQL</span><span class="chip">MariaDB</span><span class="chip">WinDesign</span><span class="chip">MCD/MLD</span></div></div>
+<a class="btn btn-primary" href="index.html#projets" style="justify-content:center">← Toutes les SAÉ</a>
+</aside>
+</main>
+<footer><div class="wrap">Smail Ouakli · BUT Informatique · IUT de Blagnac · Portfolio mis à jour en décembre 2026</div></footer>
+<script src="assets/js/main.js"></script>
 </body>
 </html>
